@@ -1,55 +1,208 @@
 
-/* 全局样式 */
+/* ===== 全局设置 ===== */
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    padding: 40px 20px;
-    font-family: Arial, "Microsoft YaHei", sans-serif;
-    background: #f5f7fb;
-    color: #263445;
-    line-height: 1.8;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background: #f4f6fa;
+    color: #26364a;
+    line-height: 1.7;
 }
 
-/* 主标题 */
-h1 {
+/* ===== 顶部导航 ===== */
+.header {
+    background: #193b61;
+    color: white;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.75;
+    margin-top: 5px;
+}
+
+/* ===== 页面主体 ===== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ===== 欢迎区域 ===== */
+.welcome {
+    background: linear-gradient(135deg, #234d78, #3978a5);
+    color: white;
+    padding: 55px 30px;
+    border-radius: 16px;
     text-align: center;
-    color: #244c70;
-    font-size: 32px;
-    margin-top: 30px;
+    margin-bottom: 28px;
 }
 
-/* 副标题 */
-body > p {
-    text-align: center;
-    color: #78889a;
+.welcome h1 {
+    font-size: 30px;
+    margin: 0 0 12px;
 }
 
-/* 内容区域 */
-h2 {
-    color: #315b7d;
-    margin-top: 45px;
+.welcome p {
+    color: #e5edf6;
+    margin: 5px;
 }
 
-/* 题目模块 */
-ul {
-    list-style: none;
-    padding: 0;
-    max-width: 650px;
+/* ===== 数据统计 ===== */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 40px;
 }
 
-li {
+.stat-card {
     background: white;
-    padding: 18px 22px;
-    margin: 12px 0;
+    padding: 22px;
     border-radius: 12px;
+    text-align: center;
     box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.stat-card h2 {
+    color: #285a86;
+    font-size: 30px;
+    margin: 0;
+}
+
+.stat-card p {
+    color: #8290a0;
+    margin: 5px 0 0;
+}
+
+/* ===== 模块区域 ===== */
+.section {
+    margin-bottom: 38px;
+}
+
+.section > h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3978a5;
+    padding-left: 12px;
+}
+
+/* ===== 六大知识模块 ===== */
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.module-card {
+    background: white;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    padding: 22px;
+    text-align: left;
+    cursor: pointer;
     transition: 0.2s;
 }
 
-li:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+.module-card:hover {
+    transform: translateY(-4px);
+    border-color: #3978a5;
+    box-shadow: 0 7px 20px rgba(30,65,100,0.10);
+}
+
+.module-card span {
+    color: #3978a5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.module-card h3 {
+    font-size: 17px;
+    margin: 12px 0 5px;
+    color: #263f5b;
+}
+
+.module-card p {
+    font-size: 13px;
+    color: #8995a4;
+    margin: 0;
+}
+
+/* ===== 题型按钮 ===== */
+.type-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.type-list button {
+    background: white;
+    border: 1px solid #dce5ee;
+    padding: 17px 10px;
+    border-radius: 10px;
+    color: #285a86;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.type-list button:hover {
+    background: #285a86;
+    color: white;
+}
+
+/* ===== 答题区域 ===== */
+.quiz-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+}
+
+/* ===== 底部 ===== */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8a96a5;
+    font-size: 13px;
+    background: white;
+}
+
+/* ===== 手机适配 ===== */
+@media (max-width: 700px) {
+    .module-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 14px 5px;
+    }
+
+    .stat-card h2 {
+        font-size: 23px;
+    }
+
+    .type-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome {
+        padding: 35px 15px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
 }
