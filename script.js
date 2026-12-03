@@ -116,9 +116,27 @@ function submitAnswer() {
     const correct = selected.length === q.answer.length &&
         selected.every(item => q.answer.includes(item));
 
-    if (correct) {
-        score++;
+  if (correct) {
+    score++;
+} else {
+    // 自动保存错题
+    const wrongQuestions = JSON.parse(
+        localStorage.getItem("wrongQuestions") || "[]"
+    );
+
+    // 避免重复收录
+    const exists = wrongQuestions.some(
+        item => JSON.stringify(item) === JSON.stringify(q)
+    );
+
+    if (!exists) {
+        wrongQuestions.push(q);
+        localStorage.setItem(
+            "wrongQuestions",
+            JSON.stringify(wrongQuestions)
+        );
     }
+}
 
     let feedback = correct
         ? "<h3>回答正确！</h3>"
