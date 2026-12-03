@@ -467,5 +467,4 @@ window.questionsBank = [
     explanation: "辅导员考核结果与职务聘任、奖惩、晋级等挂钩。",
     source: "《普通高等学校辅导员队伍建设规定》第十八条"
 }
-
 ];
