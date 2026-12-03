@@ -2,27 +2,105 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>高校辅导员考试题库</title>
-</head>    
-<script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-    <h1>高校辅导员考试题库</h1>
-    <p>浙江省高校辅导员招聘考试专项题库</p>
+    <header class="header">
+        <div class="logo">高校辅导员考试题库</div>
+        <div class="subtitle">ZHEJIANG COLLEGE COUNSELOR EXAM BANK</div>
+    </header>
 
-    <h2>请选择练习模块</h2>
+    <main class="container">
 
-    <ul>
-        <li>思想政治教育</li>
-        <li>高等教育学与心理学</li>
-        <li>辅导员职业能力与学生事务管理</li>
-        <li>教育法律法规</li>
-        <li>时事政治</li>
-        <li>浙江省情与综合知识</li>
-    </ul>
+        <section class="welcome">
+            <h1>欢迎来到辅导员考试题库</h1>
+            <p>聚焦浙江高校招聘 · 兼顾全国考试</p>
+            <p>系统学习知识考点，科学提升备考效率。</p>
+        </section>
 
-    <p>单选题 · 多选题 · 判断题 · 简答题</p>
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="total-count">3</h2>
+                <p>当前示例题目</p>
+            </div>
+            <div class="stat-card">
+                <h2>6</h2>
+                <p>知识模块</p>
+            </div>
+            <div class="stat-card">
+                <h2>4</h2>
+                <p>题目类型</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>选择练习模块</h2>
+
+            <div class="module-grid">
+                <button class="module-card" onclick="startPractice('思想政治教育')">
+                    <span>01</span>
+                    <h3>思想政治教育</h3>
+                    <p>理想信念 · 价值引领</p>
+                </button>
+
+                <button class="module-card" onclick="startPractice('高等教育学与心理学')">
+                    <span>02</span>
+                    <h3>高等教育学与心理学</h3>
+                    <p>教育理论 · 学生心理</p>
+                </button>
+
+                <button class="module-card" onclick="startPractice('辅导员职业能力与学生事务管理')">
+                    <span>03</span>
+                    <h3>辅导员职业能力</h3>
+                    <p>学生管理 · 日常事务</p>
+                </button>
+
+                <button class="module-card" onclick="startPractice('教育法律法规')">
+                    <span>04</span>
+                    <h3>教育法律法规</h3>
+                    <p>法律政策 · 规章制度</p>
+                </button>
+
+                <button class="module-card" onclick="startPractice('时事政治')">
+                    <span>05</span>
+                    <h3>时事政治</h3>
+                    <p>重要会议 · 教育热点</p>
+                </button>
+
+                <button class="module-card" onclick="startPractice('浙江省情与综合知识')">
+                    <span>06</span>
+                    <h3>浙江省情与综合知识</h3>
+                    <p>浙江特色 · 综合分析</p>
+                </button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>题型练习</h2>
+            <div class="type-list">
+                <button onclick="startType('单选题')">单选题</button>
+                <button onclick="startType('多选题')">多选题</button>
+                <button onclick="startType('判断题')">判断题</button>
+                <button onclick="startType('简答题')">简答题</button>
+            </div>
+        </section>
+
+        <section class="section quiz-section" id="quiz-area" hidden>
+            <h2 id="quiz-title">开始练习</h2>
+            <div id="question-area"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>高校辅导员考试题库 · 个人学习项目</p>
+        <p>持续更新 · 系统备考 · 查漏补缺</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
