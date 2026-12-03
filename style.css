@@ -1,0 +1,55 @@
+
+/* 全局样式 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    background: #f5f7fb;
+    color: #263445;
+    line-height: 1.8;
+}
+
+/* 主标题 */
+h1 {
+    text-align: center;
+    color: #244c70;
+    font-size: 32px;
+    margin-top: 30px;
+}
+
+/* 副标题 */
+body > p {
+    text-align: center;
+    color: #78889a;
+}
+
+/* 内容区域 */
+h2 {
+    color: #315b7d;
+    margin-top: 45px;
+}
+
+/* 题目模块 */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 650px;
+}
+
+li {
+    background: white;
+    padding: 18px 22px;
+    margin: 12px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+}
