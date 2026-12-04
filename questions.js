@@ -1,4 +1,3 @@
-
 window.questionsBank = [
   {
     module: "思想政治教育",
